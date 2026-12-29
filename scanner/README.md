@@ -4,7 +4,7 @@ Receipt Lens is an independent Android 7.0+ app. Scanning works offline. The opt
 
 ## Try it
 
-1. Install the [personal build](../dist/ReceiptLens-1.0.apk) over v0.10 or build the source in Android Studio. The application ID is `local.receiptlens`, so it can coexist with MojDDV.
+1. Download the APK from the [Receipt Lens 1.0 release](https://github.com/AleksandarTokarev/receipt-lens/releases/tag/1.0) or build the source in Android Studio. The application ID is `local.receiptlens`, so it can coexist with MojDDV.
 2. Select **Open photo** and pick the [demo image](OfflineDemo.png). Expect **From photo · 23 B** and `OFFLINE-DEMO-1234567890`. Keep both demo codes offline. They are not fiscal receipts.
 3. Choose the [synthetic folded example](FoldedDemo.png) to exercise automatic grid correction. Expect **Code read after correction** and **From photo · 75 B**. This is generated test data, unrelated to any actual receipt.
 4. For a camera check, display either demo on another screen. Keep the whole square and a margin in view, then tap the preview to focus. Try 2× from farther back if the phone struggles at close range.
