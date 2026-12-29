@@ -1,0 +1,16 @@
+# Private, local inputs and decompiler output
+*.apk
+/analysis/
+
+# Android Studio / Gradle
+.idea/
+.gradle/
+.kotlin/
+local.properties
+build/
+*.iml
+*.jks
+*.keystore
+*.aab
+*.apks
+ORIGINAL-README.md

@@ -1,0 +1,1 @@
+# This is a replacement application for MojDDV which allows choosing images from the gallery to be submitted to UJP, includes better algorithms to scan Barcodes that are unscannable by MojDDV

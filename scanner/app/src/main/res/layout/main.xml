@@ -1,0 +1,71 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="16dp" android:paddingEnd="8dp" android:paddingTop="7dp" android:paddingBottom="7dp">
+        <ImageView android:layout_width="34dp" android:layout_height="34dp"
+            android:src="@drawable/lens" android:importantForAccessibility="no" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" android:text="@string/app_name" android:textColor="#FFFFFF"
+            android:textSize="19sp" android:fontFamily="sans-serif-medium" />
+        <TextView android:id="@+id/session" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#77F4D3" android:text="@string/offline" android:textSize="14sp" />
+        <ImageButton android:id="@+id/report_irregularity" android:layout_width="48dp"
+            android:layout_height="48dp" android:layout_marginStart="2dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_horn" android:tint="@color/nav"
+            android:contentDescription="@string/incident_title"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/scan_page" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:background="#091217">
+        <androidx.camera.view.PreviewView android:id="@+id/preview"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:contentDescription="@string/focus"/>
+        <local.receiptlens.FinderView android:id="@+id/guide" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:importantForAccessibility="no"/>
+        <TextView android:id="@+id/center" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:gravity="center" android:layout_gravity="center"
+            android:textColor="#77f4d3" android:textSize="18sp" android:fontFamily="sans-serif-medium"
+            android:padding="16dp" android:accessibilityLiveRegion="polite" />
+    </FrameLayout>
+    <LinearLayout android:id="@+id/controls" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:paddingLeft="18dp" android:paddingRight="18dp" android:paddingTop="16dp">
+        <Button android:id="@+id/z1" style="@style/Action" android:text="@string/zoom1"/>
+        <Button android:id="@+id/z2" style="@style/Action" android:layout_marginStart="8dp" android:text="@string/zoom2"/>
+        <Button android:id="@+id/z3" style="@style/Action" android:layout_marginStart="8dp" android:text="@string/zoom3"/>
+        <Button android:id="@+id/light" style="@style/Action" android:layout_marginStart="12dp"
+            android:layout_weight="1.55" android:text="@string/light"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="24sp" android:fontFamily="sans-serif-medium" android:textColor="#F7FCFD"/>
+        <TextView android:id="@+id/help" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="5dp" android:textSize="15sp" android:textColor="#B3C7CC"
+            android:lineSpacingExtra="2dp" android:minLines="2" android:accessibilityLiveRegion="polite"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="16dp">
+            <Button android:id="@+id/action" style="@style/Action" android:layout_marginEnd="10dp" />
+            <Button android:id="@+id/photo" style="@style/Action" android:text="@string/photo"/>
+        </LinearLayout>
+    </LinearLayout>
+    </LinearLayout>
+    <ScrollView android:id="@+id/page" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true" android:visibility="gone"
+        android:background="#091217" android:saveEnabled="false">
+        <LinearLayout android:id="@+id/panel" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp" android:saveEnabled="false" />
+    </ScrollView>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#25373E"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="5dp" android:paddingBottom="5dp" android:orientation="horizontal">
+        <Button android:id="@+id/tab_scan" style="@style/Navigation" android:drawableTop="@drawable/ic_scan" android:text="@string/tab_scan"/>
+        <Button android:id="@+id/tab_reports" style="@style/Navigation" android:drawableTop="@drawable/ic_reports" android:text="@string/tab_reports"/>
+        <Button android:id="@+id/tab_profile" style="@style/Navigation" android:drawableTop="@drawable/ic_profile" android:text="@string/tab_profile"/>
+        <Button android:id="@+id/tab_config" style="@style/Navigation" android:drawableTop="@drawable/ic_config" android:text="@string/tab_config"/>
+    </LinearLayout>
+</LinearLayout>
